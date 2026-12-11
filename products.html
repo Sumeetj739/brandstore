@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-root="">
+<head>
+<!-- GENERATED FILE: edit tools/build.py (and the page script in js/pages/), then run python3 tools/build.py -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Brandstore">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<title>Shop Online | Brandstore</title>
+<meta name="description" content="Browse thousands of styles for men, women and kids. Filter by brand, size, colour and price.">
+<meta name="theme-color" content="#ef4d36">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brandstore">
+<meta property="og:title" content="Shop Online | Brandstore">
+<meta property="og:description" content="Browse thousands of styles for men, women and kids. Filter by brand, size, colour and price.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-nav="" data-layout="" data-role="" data-tabbar="off" data-mhead="search" >
+<noscript><div class="ns" style="background:#fff3cd;padding:14px;text-align:center">Brandstore needs JavaScript to run. Please enable JavaScript in your browser.</div></noscript>
+<div id="app-header"></div>
+<main id="main" class="">
+
+<div class="wrap page-pad">
+  <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
+  <div class="lh"><h1 id="lTitle">Products</h1><div class="sortbox desk"><label for="sortSel">Sort by :</label><select class="form-select" id="sortSel"></select></div></div>
+  <div class="mob-bar no-print"><button type="button" data-bs-toggle="offcanvas" data-bs-target="#sortCanvas">SORT</button><button type="button" data-bs-toggle="offcanvas" data-bs-target="#filterCanvas">FILTER <span id="fCnt"></span></button></div>
+  <div class="chips" id="chips"></div>
+  <div class="listing">
+    <aside class="filters filters-d" id="filtersD" aria-label="Filters"></aside>
+    <section aria-live="polite"><div id="grid"></div><div id="pager"></div></section>
+  </div>
+</div>
+<div class="offcanvas offcanvas-end" tabindex="-1" id="filterCanvas" aria-labelledby="fcT"><div class="offcanvas-header"><h2 class="offcanvas-title h6 fw-bold text-uppercase" id="fcT">Filters</h2><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div><div class="offcanvas-body p-0" id="filtersM"></div><div class="p-3 border-top"><button class="btn btn-brand w-100" data-bs-dismiss="offcanvas" type="button">Show results</button></div></div>
+<div class="offcanvas offcanvas-bottom" tabindex="-1" id="sortCanvas" aria-labelledby="scT" style="height:auto"><div class="offcanvas-header"><h2 class="offcanvas-title h6 fw-bold text-uppercase" id="scT">Sort by</h2><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div><div class="offcanvas-body pt-0" id="sortM"></div></div>
+
+</main>
+<div id="app-footer"></div>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/art.js"></script>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages/listing.js"></script>
+</body>
+</html>
